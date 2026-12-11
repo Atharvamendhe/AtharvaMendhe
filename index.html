@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Portfolio of Atharva Mendhe — Full-Stack Developer and AI/ML Enthusiast.">
+  <meta name="theme-color" content="#0b0b0c">
+  <title>Atharva Mendhe — Full-Stack Developer &amp; AI/ML Enthusiast</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=JetBrains+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!sessionStorage.getItem("portfolio-boot-seen") && !reduceMotion) {
+        document.documentElement.classList.add("boot");
+      }
+    } catch (error) {
+      // Storage may be unavailable in private browsing.
+    }
+  </script>
+  <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
+</head>
+
+<body>
+  <div id="boot-screen" aria-hidden="true">
+    <button id="skip-boot" type="button">skip</button>
+    <div id="boot-log"></div>
+  </div>
+
+  <nav class="site-nav" aria-label="Primary navigation">
+    <div class="container nav-inner">
+      <a class="logo" href="#top">atharva<span>.dev</span></a>
+      <div class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#awards">Awards</a>
+        <a href="#terminal">Terminal</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="nav-button" id="open-palette" type="button" aria-label="Open command palette">Ctrl K</button>
+      <button class="nav-button" id="toggle-theme" type="button" aria-label="Switch theme">theme</button>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <canvas id="neural-network" aria-hidden="true"></canvas>
+    <div class="container hero-inner">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="availability"><i></i> open to internships and freelance work</span>
+          <h1>Hi, I'm <span class="gradient-text">Atharva Mendhe</span></h1>
+          <div class="role-line" id="role-text" aria-live="polite"></div>
+          <p class="lead">
+            B.Tech CSE student in Greater Noida and General Secretary of TheAceDTC.
+            I build full-stack web apps and AI tools, take on freelance projects,
+            and like turning a rough idea into something people can use.
+          </p>
+          <div class="button-row">
+            <a class="button button-primary" href="#projects">View projects</a>
+            <a class="button" href="#contact">Get in touch</a>
+            <a class="button resume-button" href="#" hidden>Download resume</a>
+          </div>
+        </div>
+
+        <aside class="code-card" aria-label="Developer profile summary">
+          <div class="window-bar"><i></i><i></i><i></i><span>about.js</span></div>
+          <pre><code><span class="syntax-comment">// who am i</span>
+<span class="syntax-keyword">const</span> <span class="syntax-function">atharva</span> = {
+  role: <span class="syntax-string">"Full-Stack Dev"</span>,
+  university: <span class="syntax-string">"GGSIPU"</span>,
+  stack: [<span class="syntax-string">"Python"</span>, <span class="syntax-string">"React"</span>,
+    <span class="syntax-string">"Flask"</span>, <span class="syntax-string">"Firebase"</span>],
+  club: <span class="syntax-string">"General Secretary"</span>,
+  os: <span class="syntax-string">"Arch Linux"</span>,
+  hackathons: <span class="syntax-number">2</span>,
+  openToWork: <span class="syntax-keyword">true</span>
+};</code></pre>
+        </aside>
+      </div>
+
+      <div class="stats-grid" aria-label="Portfolio statistics">
+        <div><strong class="counter" data-target="7">0</strong><span>projects built</span></div>
+        <div><strong class="counter" data-target="2">0</strong><span>hackathons</span></div>
+        <div><strong class="counter" data-target="4">0</strong><span>languages</span></div>
+        <div><strong class="counter" data-target="1">0</strong><span>freelance client</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="reveal">Projects</h2>
+        <p class="section-intro reveal">Things I've built. Filter by type, then open the code or the live demo.</p>
+        <div class="project-filters reveal" id="project-filters" aria-label="Filter projects"></div>
+        <div class="project-grid" id="project-grid"></div>
+      </div>
+    </section>
+
+    <div class="skills-marquee" aria-hidden="true"><div id="marquee-content"></div></div>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="reveal">Skills</h2>
+        <p class="section-intro reveal">The tools I reach for.</p>
+        <div class="skills-grid reveal">
+          <article><h3>languages</h3><p><span>C</span><span>C++</span><span>Python</span><span>JavaScript</span></p></article>
+          <article><h3>frameworks</h3><p><span>React.js</span><span>Node.js</span><span>Express.js</span><span>Flask</span></p></article>
+          <article><h3>databases</h3><p><span>MongoDB</span><span>MySQL</span><span>Firebase (Firestore)</span></p></article>
+          <article><h3>tools</h3><p><span>Git</span><span>GitHub</span><span>Arch Linux</span><span>VS Code</span><span>Postman</span></p></article>
+          <article><h3>web</h3><p><span>HTML5</span><span>CSS3</span><span>REST APIs</span><span>PWA</span><span>Firebase Auth</span><span>Firebase Hosting</span><span>API integration</span></p></article>
+          <article><h3>soft skills</h3><p><span>Communication</span><span>Leadership</span><span>Problem solving</span><span>Teamwork</span><span>Adaptability</span></p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <h2 class="reveal">Experience</h2>
+        <p class="section-intro reveal">Work, clubs and education, newest first.</p>
+        <ol class="timeline">
+          <li class="reveal">
+            <time>Sept 2026 – present</time>
+            <h3>Freelance Developer, Electrification Payment Tracker (Raju Electronics)</h3>
+            <p>Built a full-stack payment and maintenance tracker for an electrician business, with separate admin and client portals. It uses Firebase Auth and Firestore for real-time records, plans, payments and expenses, an English, Hindi and Marathi interface, WhatsApp reminders and PWA support for offline use.</p>
+          </li>
+          <li class="reveal">
+            <time>2026 – present</time>
+            <h3>General Secretary, TheAceDTC (AI/ML and AR/VR Club)</h3>
+            <p>Coordinate the club and its technical initiatives, and organize workshops, hackathons and community events.</p>
+          </li>
+          <li class="reveal">
+            <time>Nov 2025 – Sept 2026</time>
+            <h3>Tech Associate, TheAceDTC</h3>
+            <p>Contributed to AI/ML and AR/VR initiatives, joined workshops and hackathons, and built projects with fellow members.</p>
+          </li>
+          <li class="reveal">
+            <time>Jul – Sep 2025</time>
+            <h3>Web Associate Intern, RideReSale</h3>
+            <p>Developed and deployed the company’s in-house e-commerce platform with TypeScript, React.js, Node.js and MongoDB. Used business datasets to tune application logic and SEO, and improved product discoverability, contributing to 50% sales growth.</p>
+          </li>
+          <li class="reveal">
+            <time>Expected 2029</time>
+            <h3>B.Tech CSE, GGSIPU</h3>
+            <p>Data Structures and Algorithms, OOP, DBMS, Operating Systems, Computer Networks, Web Development.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="awards" class="section">
+      <div class="container">
+        <h2 class="reveal">Achievements</h2>
+        <p class="section-intro reveal">Hackathons and recognition.</p>
+        <div class="achievement-grid reveal">
+          <article><span class="achievement-icon">🏆</span><h3>5th place, Manthan Kriti</h3><p>Hackathon result for an Arduino-based Smart Dustbin.</p></article>
+          <article><span class="achievement-icon">🏥</span><h3>Manthan Kriti 2026</h3><p>Took part with SmartQueue, the hospital queue system.</p></article>
+          <article><span class="achievement-icon">🇮🇳</span><h3>Smart India Hackathon</h3><p>Official participant in the national competition.</p></article>
+          <article><span class="achievement-icon">🎖️</span><h3>General Secretary, TheAceDTC</h3><p>Leading the AI/ML and AR/VR club since 2026.</p></article>
+          <article><span class="achievement-icon">⌨️</span><h3>Competitive coding</h3><p>Regular problem solving in C++.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="now" class="section">
+      <div class="container">
+        <h2 class="reveal">Currently</h2>
+        <p class="section-intro reveal">What I'm building and learning right now.</p>
+        <div class="current-grid reveal">
+          <article><h3><i></i>building</h3><ul><li><strong>Electrification Payment Tracker</strong> for a freelance client</li><li><strong>Personal Jarvis</strong>, a voice assistant using OpenJarvis and ElevenLabs</li><li><strong>Interactive DSA visualizer</strong> for learning algorithms</li></ul></article>
+          <article><h3><i></i>learning</h3><ul><li>Data structures and algorithms in <strong>C++</strong></li><li>AI-powered apps with the <strong>Gemini API</strong></li></ul></article>
+          <article><h3><i></i>leading</h3><ul><li>Workshops, hackathons and events as General Secretary of <strong>TheAceDTC</strong></li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="terminal" class="section terminal-section">
+      <div class="container">
+        <h2 class="reveal">Terminal</h2>
+        <p class="section-intro reveal">Prefer a command line? Type <strong class="mono">help</strong> and press Enter.</p>
+        <div class="terminal-window reveal">
+          <div class="window-bar"><i></i><i></i><i></i><span>visitor@atharva: ~</span></div>
+          <div id="terminal-output" role="log" aria-live="polite"></div>
+          <label class="terminal-prompt"><span>$</span><input id="terminal-input" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal command"></label>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="container contact-inner">
+        <div class="tesseract" id="tesseract" aria-hidden="true"></div>
+        <h2 class="reveal">Let's build something <span class="gradient-text">together</span></h2>
+        <p class="section-intro reveal">Open to internships, freelance work, collaborations and hackathon teams.</p>
+        <div class="button-row reveal">
+          <a class="button button-primary" href="mailto:atharvamendhe1307@gmail.com">Email me</a>
+          <a class="button" href="tel:+917058247305">Call 7058247305</a>
+          <a class="button" href="https://www.linkedin.com/in/atharva-mendhe/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="button" href="https://github.com/Atharvamendhe" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="button resume-button" href="#" hidden>Download resume</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>Designed and built by Atharva Mendhe. Press <kbd>Ctrl</kbd> + <kbd>K</kbd> to jump anywhere.</footer>
+
+  <div class="command-palette" id="command-palette" role="dialog" aria-modal="true" aria-label="Command palette">
+    <div class="palette-panel">
+      <input id="palette-input" type="text" placeholder="Type a command..." aria-label="Search commands">
+      <ul id="palette-list"></ul>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
